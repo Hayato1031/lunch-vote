@@ -1,0 +1,35 @@
+{
+  "groups": [
+    {
+      "id": "f6ae34ec-1097-4b9c-94c5-c063a0339ca0",
+      "name": "F班",
+      "options": [
+        {
+          "id": "378b8323-e675-4eb3-a9bb-f900f7e959fe",
+          "name": "ケバブ"
+        },
+        {
+          "id": "c36abe5a-6fd5-4dbb-b093-d240e7fb4d3b",
+          "name": "コンビニ"
+        },
+        {
+          "id": "fc2dcc14-6d47-42b3-8132-a86e6d7939a5",
+          "name": "お弁当"
+        },
+        {
+          "id": "f9974fca-7958-4d31-9966-d64c2c2529ea",
+          "name": "スーパー"
+        }
+      ],
+      "resultsVisible": false
+    }
+  ],
+  "votes": {
+    "f6ae34ec-1097-4b9c-94c5-c063a0339ca0": {
+      "378b8323-e675-4eb3-a9bb-f900f7e959fe": 0,
+      "c36abe5a-6fd5-4dbb-b093-d240e7fb4d3b": 0,
+      "fc2dcc14-6d47-42b3-8132-a86e6d7939a5": 0,
+      "f9974fca-7958-4d31-9966-d64c2c2529ea": 0
+    }
+  }
+}
